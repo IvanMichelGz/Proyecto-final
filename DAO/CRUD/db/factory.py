@@ -26,8 +26,7 @@ def get_dao_from_config(config_path="config.json"):
             trusted_connection=sql_conf.get("trusted_connection", False)
         )
 
-    elif dao_type=="excel":
-        excel_conf=config["excel"]
-        return UserExcelDAO(filepath=excel_conf["filepath"])
+    elif config["dao_type"] == "excel":
+        return UserExcelDAO(config["excel"]["filepath"])
     else:
         raise ValueError(f"Tipo de DAO desconocido: {dao_type}")

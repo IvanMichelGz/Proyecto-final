@@ -12,9 +12,9 @@ def main():
 
     # Crear usuarios de prueba
     usuarios = [
-        User(524, "Ana Torres", "ana.tobdshjrjdres@example.com", "2025-10-01"),
-        User(742, "Luis Martínez", "luishs.bhdcmartinez@example.com", "2025-10-05"),
-        User(477881, "María López", "marians.lobhsxhjbpez@example.com", "2025-10-10")
+        User(524, "Ana Torres", "ana.tobdshjjdres@45example.com", "2025-10-01"),
+        User(742, "Luis Martínez", "luiss.hdcma45rtinez@example.com", "2025-10-05"),
+        User(477881, "María López", "maris.lo54bhsxhjbpez@example.com", "2025-10-10")
     ]
 
     print("\nCREANDO USUARIOS")

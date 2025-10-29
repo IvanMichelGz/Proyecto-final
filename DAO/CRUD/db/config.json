@@ -1,0 +1,15 @@
+{
+  "dao_type": "sqlserver",
+  "sqlserver": {
+    "driver": "ODBC Driver 17 for SQL Server",
+    "server": "IVANMICHEL07XD",
+    "port": 1433,
+    "database": "ComercialDB",
+    "username": "sa",
+    "password": "Ivan123",
+    "trusted_connection": false
+  },
+  "excel": {
+    "filepath": "data/Clientes.xlsx"
+  }
+}
